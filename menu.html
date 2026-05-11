@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Menú Principal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="login-box" style="width: 400px;">
+        <h2 id="saludo">Hola</h2>
+        <p class="subtitle">¿Qué deseas gestionar hoy?</p>
+        
+        <div class="menu-grid">
+            <div class="menu-item" onclick="location.href='index.html'">
+                <span style="font-size: 1.5rem;">📝</span>
+                <div style="text-align: left;">
+                    <strong style="display: block;">Mi Blog de Notas</strong>
+                    <small style="color: #6b7280;">Escribe y guarda tus ideas</small>
+                </div>
+            </div>
+
+            <div class="menu-item" onclick="location.href='formulario.html'">
+                <span style="font-size: 1.5rem;">🚪</span>
+                <div style="text-align: left;">
+                    <strong style="display: block;">Cerrar Sesión</strong>
+                    <small style="color: #6b7280;">Volver al inicio</small>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const nombre = localStorage.getItem("usuarioLogueado") || "Usuario";
+        document.getElementById("saludo").innerText = `¡Hola, ${nombre}! 👋`;
+    </script>
+</body>
+</html>

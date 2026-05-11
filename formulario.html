@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Iniciar Sesión</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="login-box">
+        <h1>Bienvenido</h1>
+        <span class="subtitle">Ingresa tus datos para continuar</span>
+        
+        <form onsubmit="entrar(event)">
+            <label class="required-label">Nombre de Usuario (Obligatorio)</label>
+            <input type="text" id="nombre" placeholder="Ej: Darwin Florez" required>
+            
+            <label class="required-label">Contraseña (Obligatorio)</label>
+            <input type="password" placeholder="••••••••" required>
+            
+            <button type="submit" class="btn-main">INICIAR SESIÓN</button>
+        </form>
+    </div>
+
+    <script>
+        function entrar(e) {
+            e.preventDefault();
+            localStorage.setItem("usuarioLogueado", document.getElementById("nombre").value);
+            window.location.href = "menu.html";
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Notas en la Nube</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="blog-container">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+            <h2 style="margin: 0; color: var(--primary);">Mis Pensamientos ☁️</h2>
+            <button class="btn-main" style="width: auto; padding: 10px 20px;" onclick="location.href='menu.html'">🏠 Menú</button>
+        </div>
+
+        <textarea id="notas" placeholder="Este es tu espacio seguro, escribe lo que desees..."></textarea>
+
+        <div style="display: flex; gap: 10px; margin-top: 20px;">
+            <button class="btn-main" onclick="guardar()">💾 GUARDAR NOTA</button>
+            <button class="btn-main" style="background: #e5e7eb; color: #374151;" onclick="cargar()">📂 CARGAR ÚLTIMA</button>
+            <button class="btn-main" style="background: var(--danger);" onclick="limpiar()">🗑️ BORRAR</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
